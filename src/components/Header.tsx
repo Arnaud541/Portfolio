@@ -58,7 +58,7 @@ export default function Header({ theme, onToggleTheme }: Props) {
               </li>
             ))}
           </ul>
-          <a href={contact.cv} download className="btn btn-solid min-h-11 px-5">
+          <a href={contact.cv} download={contact.cvFileName} className="btn btn-solid min-h-11 px-5">
             Télécharger mon CV
           </a>
           <ThemeToggle theme={theme} onToggle={onToggleTheme} />
@@ -140,7 +140,7 @@ function MobileMenu({ theme, onToggleTheme, onClose, closeRef }: MobileMenuProps
         </ul>
       </nav>
 
-      <a href={contact.cv} download className="btn btn-solid w-full">
+      <a href={contact.cv} download={contact.cvFileName} className="btn btn-solid w-full">
         <DownloadIcon size={18} />
         Télécharger mon CV
       </a>
