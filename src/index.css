@@ -81,3 +81,80 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+@layer components {
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 48px;
+    padding: 0 1.5rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    white-space: nowrap;
+    transition:
+      transform 0.2s ease,
+      filter 0.2s ease,
+      box-shadow 0.2s ease,
+      background-color 0.2s ease;
+  }
+
+  .btn:hover {
+    transform: translateY(-2px);
+  }
+
+  /* Bouton plein bordeaux */
+  .btn-solid {
+    background: var(--color-wine);
+    color: #fff;
+  }
+  .btn-solid:hover {
+    filter: brightness(1.12);
+    box-shadow: 0 8px 20px -8px rgb(140 29 47 / 0.55);
+  }
+
+  /* Bouton contour (couleur d'accent sur la page) */
+  .btn-outline {
+    border: 1.5px solid var(--accent);
+    color: var(--accent);
+  }
+  .btn-outline:hover {
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+  }
+
+  /* Variantes du bloc contact, sur fond bordeaux */
+  .btn-white {
+    background: #fff;
+    color: var(--color-wine);
+  }
+  .btn-white:hover {
+    filter: brightness(1.05);
+    box-shadow: 0 8px 20px -8px rgb(0 0 0 / 0.4);
+  }
+  .btn-outline-white {
+    border: 1.5px solid #fff;
+    color: #fff;
+  }
+  .btn-outline-white:hover {
+    background: rgb(255 255 255 / 0.1);
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 24px;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 9999px;
+    background: var(--badge);
+    padding: 0.25rem 0.75rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--ink);
+  }
+}
