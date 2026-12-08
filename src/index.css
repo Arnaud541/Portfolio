@@ -14,6 +14,9 @@
   --badge: #eedfe1;
   --line: #dcc6c9;
   --accent: #8c1d2f;
+  /* Illustrations « En dehors du code » */
+  --illu-ground: #e8d6d8;
+  --illu-dark: #2e2326;
   color-scheme: light;
 }
 
@@ -27,6 +30,8 @@
   --badge: #3a2a2f;
   --line: #4a3a3f;
   --accent: #e8798b;
+  --illu-ground: #2f2427;
+  --illu-dark: #6a555b;
   color-scheme: dark;
 }
 
@@ -157,4 +162,18 @@
     font-weight: 500;
     color: var(--ink);
   }
+}
+
+/* Survol des logos de compétences : petit saut + ombre à la couleur de la marque */
+.skill-logo {
+  transition:
+    transform 0.25s ease,
+    filter 0.25s ease;
+}
+.group:hover .skill-logo {
+  transform: translateY(-3px) scale(1.15);
+  filter: drop-shadow(0 3px 4px var(--logo-shadow));
+}
+.dark .group:hover .skill-logo {
+  filter: drop-shadow(0 3px 4px var(--logo-shadow-dark));
 }
